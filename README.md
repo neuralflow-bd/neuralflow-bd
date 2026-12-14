@@ -1,184 +1,129 @@
-<p align="center">
-  <img src="./banner.png" alt="Neural Flow Banner" width="100%">
-</p>
-
 <div align="center">
 
-# 🚀 Neural Flow
+<img src="./assets/brand/logo.webp" alt="Neural Flow Logo" width="96" />
 
-### Build Better. Ship Faster.
+# Neural Flow
 
-**Modern Web Applications • AI Solutions • Open Source • Developer Tools**
+### *A Zulfiqar AI Lab Venture*
 
-[![Website](https://img.shields.io/badge/Website-Coming%20Soon-2563EB?style=for-the-badge)](#)
-[![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](#)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Projects-F97316?style=for-the-badge)](#)
+**Your Complete Digital & Technology Partner**
 
-Building modern software with simplicity, performance, and exceptional user experience.
+[![GitHub](https://img.shields.io/badge/GitHub-neuralflow--bd-D92332?style=for-the-badge&logo=github&logoColor=white)](https://github.com/neuralflow-bd)
+[![Mother Brand](https://img.shields.io/badge/Parent%20Lab-Zulfiqar%20AI%20Lab-3F4652?style=for-the-badge)](#about-neural-flow)
+[![Email](https://img.shields.io/badge/Contact-neural.flow.bd%40gmail.com-1F242D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neural.flow.bd@gmail.com)
+
+Scalable web platforms, custom software, mobile apps, UI/UX design, growth marketing, and practical AI automation built in Bangladesh.
 
 </div>
 
 ---
 
-# 🌟 About Neural Flow
+## About Neural Flow
 
-Neural Flow is a software development organization dedicated to building modern, scalable, and production-ready software.
+**Neural Flow** is the client solutions and technology venture operating under **Zulfiqar AI Lab** (*"Your Complete Digital & Technology Partner."*). While **Zulfiqar AI Lab** focuses on independent software R&D and in-house tools, **Neural Flow** helps businesses, founders, and organizations design, launch, automate, and scale digital products with clear engineering discipline.
 
-We develop high-quality web applications, SaaS platforms, AI-powered solutions, and business management systems using clean architecture, responsive design, and modern technologies.
-
----
-
-# 🚀 Our Mission
-
-Our mission is to empower businesses, developers, and communities through innovative software that is fast, secure, reliable, and easy to use.
+- **Parent Organization:** [Zulfiqar AI Lab](https://github.com/neuralflow-bd)
+- **Location:** Dhaka, Bangladesh
+- **Contact:** `neural.flow.bd@gmail.com`
 
 ---
 
-# 🛠️ What We Build
+## What We Build
 
-### 🌐 Websites
+### 1. Website Development
+- Business & Corporate Websites
+- E-Commerce & Multi-Vendor Marketplaces
+- Portfolio Websites & High-Converting Landing Pages
+- Web Applications & WordPress Solutions
+- Booking Websites, Redesign & Ongoing Maintenance
 
-- Business Websites
-- Corporate Websites
-- Portfolio Websites
-- Landing Pages
+### 2. Software Development
+- Custom Business Software
+- ERP, CRM, HRM & Payroll Systems
+- Inventory Management & POS Solutions
+- Accounting Software
+- School, Hospital, Travel Agency, Restaurant & Hotel Management Systems
 
-### 🛒 eCommerce Solutions
+### 3. Mobile App Development
+- Android, iOS & Cross-Platform Applications
+- E-Commerce, Food Delivery & Ride-Sharing Apps
+- Booking & Business Management Apps
+- Dedicated Customer & Rider Apps
 
-- Online Stores
-- Admin Dashboards
-- Inventory Management
-- Order Management Systems
+### 4. UI/UX & Graphics Design
+- Website & Mobile App UI/UX Design
+- Analytics Dashboards & Design Systems
+- Logo Design, Brand Identity & Business Cards
+- Social Media Creatives, Banners, Posters & Packaging Design
 
-### 📡 ISP Solutions
+### 5. Digital Marketing
+- Social Media Marketing
+- Facebook, Instagram, Google, TikTok & YouTube Ads
+- SEO & Local SEO
+- Content Marketing, Email Marketing & Lead Generation
+- Marketing Consulting
 
-- ISP Management Systems
-- Customer Portals
-- Billing Platforms
-- Network Administration
-
-### 🤖 AI Solutions
-
-- AI Assistants
-- Workflow Automation
-- AI Integrations
-- Productivity Tools
-
-### 📱 Web Applications
-
-- Progressive Web Apps (PWA)
-- SaaS Platforms
-- Business Management Systems
-- Internal Enterprise Tools
-
----
-
-# 💻 Technology Stack
-
-## Frontend
-
-- HTML5
-- CSS3
-- JavaScript
-- TypeScript
-
-## Backend
-
-- Node.js
-- Firebase
-
-## Database
-
-- Cloud Firestore
-- Firebase Storage
-
-## Development Tools
-
-- Git
-- GitHub
-- VS Code
-- Cursor
-- Claude Code
+### 6. Business Automation & AI Solutions
+- AI Chatbots & WhatsApp Automation
+- Customer Support & Workflow Automation
+- Automated Booking Systems
+- Custom AI Integrations & Business Process Automation
 
 ---
 
-# 📂 Featured Projects
+## Zulfiqar AI Lab Product Ecosystem
 
-Some of the solutions developed under Neural Flow include:
+Alongside client delivery through **Neural Flow**, our parent lab builds fast, privacy-focused, and practical software products:
 
-- 🌐 Business Websites
-- 🛒 eCommerce Platforms
-- 📡 ISP Management Systems
-- 📚 Educational Platforms
-- 🍽️ Restaurant Management Systems
-- 🏥 Healthcare Solutions
-- 🤖 AI Applications
-- 📊 Admin Dashboards
-
-> More exciting projects are coming soon.
+| Product | Focus | Status | Link |
+| :--- | :--- | :--- | :--- |
+| **Harsi** | Ultra HD WebRTC Video Meetings & Collaboration | Live (`v1.0.0`) | [harsi-one.vercel.app](https://harsi-one.vercel.app/) |
+| **Flux** | Fast Offline Local P2P File Sharing | Live | [flux-wheat-nine.vercel.app](https://flux-wheat-nine.vercel.app/) |
+| **Spark IDE** | Fast, Private Code Editor with Local & Cloud AI | Live (`v2.0`) | [spark-ide-nine.vercel.app](https://spark-ide-nine.vercel.app/) |
+| **MENTOR** | Sub-Millisecond Offline PC Trackpad & Remote Control | Live (`v1.2.0`) | [mentor-main.pages.dev](https://mentor-main.pages.dev/) |
+| **Spark AI Assistant** | Next-Gen In-House AI Assistant | Active R&D | — |
 
 ---
 
-# ✨ Development Principles
+## Technology Stack
 
-- ⚡ Performance First
-- 🎨 Modern UI/UX
-- 🔒 Security by Design
-- 📱 Mobile-First Responsive Design
-- ☁️ Cloud Ready
-- ♿ Accessibility
-- 📈 Scalable Architecture
-- 🚀 Production-Ready Quality
+| Layer | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript, TypeScript, React, Tailwind CSS |
+| **Backend & Services** | Node.js, REST APIs, Firebase |
+| **Database & Storage** | Cloud Firestore, Firebase Storage |
+| **Tooling & Workflow** | Git, GitHub, VS Code, Antigravity |
 
 ---
 
-# ❤️ Open Source
+## How We Work
 
-We believe in learning by building and sharing.
-
-Selected Neural Flow projects are open source to support developers, students, and the broader community.
-
-We welcome ideas, issues, discussions, and pull requests.
-
----
-
-# 📈 Current Focus
-
-- Modern Web Development
-- AI Integration
-- Firebase Ecosystem
-- Progressive Web Apps
-- SaaS Platforms
-- Open Source Projects
+- **Clear Scope & Architecture:** Structured planning, clean codebases, and predictable delivery milestones.
+- **Practical AI & Automation:** Automation and AI workflows built around real operational bottlenecks rather than hype.
+- **Responsive & Maintainable:** Mobile-first interfaces, clean UI/UX systems, and long-term maintainability.
+- **Community & Open Source:** Selected tools and developer utilities are shared openly with the community.
 
 ---
 
-# 🤝 Contributing
+## Contributing & Collaboration
 
-We welcome contributions from the community.
+We welcome feedback, collaboration, and contributions from developers and builders.
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Open a Pull Request.
-
-Please follow the project's coding standards and write clear commit messages.
+1. Fork the relevant repository.
+2. Create a feature branch (`git checkout -b feature/your-improvement`).
+3. Commit your changes with a clear message.
+4. Push to your branch and open a Pull Request.
 
 ---
 
-# 📬 Connect With Us
+## Connect With Us
 
-**GitHub Organization**
-
-https://github.com/neuralflow-bd
-
----
+- **GitHub:** [github.com/neuralflow-bd](https://github.com/neuralflow-bd)
+- **Email:** `neural.flow.bd@gmail.com`
 
 <div align="center">
 
-### 🚀 Build Better. Ship Faster.
-
-Made with ❤️ by **Neural Flow**
+**Neural Flow** — *A Zulfiqar AI Lab Venture*  
+Your Complete Digital & Technology Partner
 
 </div>
