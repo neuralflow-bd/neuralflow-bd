@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/brand/logo.webp" alt="Neural Flow Logo" width="96" />
+<img src="logo.webp" alt="Neural Flow Logo" width="96" />
 
 # Neural Flow
 
